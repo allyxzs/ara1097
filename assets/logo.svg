@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="ARA 1097 Urban Agriculture Atlas logo">
+  <rect width="256" height="256" rx="52" fill="#171006"/>
+  <g stroke="#5a431c" stroke-width="4">
+    <path d="M28 76 H228 M28 128 H228 M28 180 H228"/>
+    <path d="M76 28 V228 M128 28 V228 M180 28 V228"/>
+  </g>
+  <path d="M18 208 Q80 178 138 196 T240 188" fill="none" stroke="#38bdf8" stroke-width="10" stroke-linecap="round" opacity="0.55"/>
+  <circle cx="76" cy="180" r="24" fill="#4ade80" stroke="#171006" stroke-width="5"/>
+  <circle cx="128" cy="104" r="17" fill="#ffb340" stroke="#171006" stroke-width="5"/>
+  <circle cx="190" cy="70" r="20" fill="#ffb340" stroke="#171006" stroke-width="5"/>
+  <circle cx="64" cy="66" r="21" fill="#4ade80" stroke="#171006" stroke-width="5"/>
+  <circle cx="176" cy="152" r="13" fill="#f87171" stroke="#171006" stroke-width="5"/>
+  <path d="M64 52 q4 -18 20 -22 q-2 18 -20 22Z" fill="#4ade80"/>
+</svg>

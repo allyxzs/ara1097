@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460" role="img" aria-label="Urban agriculture yield per neighborhood">
+<rect width="880" height="460" fill="#171006"/>
+<text x="70" y="34" fill="#fff3d6" font-family="system-ui,sans-serif" font-size="21" font-weight="bold">ARA 1097 · Urban Agriculture Atlas — yield by neighborhood</text>
+<text x="70" y="54" fill="#c9a86a" font-family="system-ui,sans-serif" font-size="13">Fictional demo gardens · 2026-12-17 · bar = kg/m² · green ring = green cover % · dashed = overall 3.71 kg/m²</text>
+<g font-family="system-ui,sans-serif">
+<line x1="70" y1="386.0" x2="850" y2="386.0" stroke="#3a2c14" stroke-width="1"/><text x="60" y="390.0" fill="#c9a86a" font-size="12" text-anchor="end">0</text>
+<line x1="70" y1="320.0" x2="850" y2="320.0" stroke="#3a2c14" stroke-width="1"/><text x="60" y="324.0" fill="#c9a86a" font-size="12" text-anchor="end">1</text>
+<line x1="70" y1="253.9" x2="850" y2="253.9" stroke="#3a2c14" stroke-width="1"/><text x="60" y="257.9" fill="#c9a86a" font-size="12" text-anchor="end">2</text>
+<line x1="70" y1="187.9" x2="850" y2="187.9" stroke="#3a2c14" stroke-width="1"/><text x="60" y="191.9" fill="#c9a86a" font-size="12" text-anchor="end">3</text>
+<line x1="70" y1="121.8" x2="850" y2="121.8" stroke="#3a2c14" stroke-width="1"/><text x="60" y="125.8" fill="#c9a86a" font-size="12" text-anchor="end">4</text>
+<line x1="70" y1="141.0" x2="850" y2="141.0" stroke="#fff3d6" stroke-width="1.5" stroke-dasharray="6 5"/>
+<rect x="106.0" y="106.0" width="84.0" height="280.0" rx="8" fill="#ffb340"/>
+<circle cx="148.0" cy="180.8" r="7" fill="#171006" stroke="#4ade80" stroke-width="3"/>
+<text x="148.0" y="96.0" fill="#fff3d6" font-size="14" font-weight="bold" text-anchor="middle">4.24</text>
+<text x="148.0" y="410" fill="#f5deb0" font-size="13" text-anchor="middle">#1 Riverside</text>
+<text x="148.0" y="430" fill="#a98c5a" font-size="11" text-anchor="middle">14850 kg · 31.03%</text>
+<rect x="262.0" y="127.8" width="84.0" height="258.2" rx="8" fill="#ffb340"/>
+<circle cx="304.0" cy="153.4" r="7" fill="#171006" stroke="#4ade80" stroke-width="3"/>
+<text x="304.0" y="117.8" fill="#fff3d6" font-size="14" font-weight="bold" text-anchor="middle">3.91</text>
+<text x="304.0" y="410" fill="#f5deb0" font-size="13" text-anchor="middle">#2 Garden Suburb</text>
+<text x="304.0" y="430" fill="#a98c5a" font-size="11" text-anchor="middle">13100 kg · 27.37%</text>
+<rect x="418.0" y="145.6" width="84.0" height="240.4" rx="8" fill="#ffb340"/>
+<circle cx="460.0" cy="283.3" r="7" fill="#171006" stroke="#4ade80" stroke-width="3"/>
+<text x="460.0" y="135.6" fill="#fff3d6" font-size="14" font-weight="bold" text-anchor="middle">3.64</text>
+<text x="460.0" y="410" fill="#f5deb0" font-size="13" text-anchor="middle">#3 Station District</text>
+<text x="460.0" y="430" fill="#a98c5a" font-size="11" text-anchor="middle">10550 kg · 22.04%</text>
+<rect x="574.0" y="169.4" width="84.0" height="216.6" rx="8" fill="#ffb340"/>
+<circle cx="616.0" cy="254.6" r="7" fill="#171006" stroke="#4ade80" stroke-width="3"/>
+<text x="616.0" y="159.4" fill="#fff3d6" font-size="14" font-weight="bold" text-anchor="middle">3.28</text>
+<text x="616.0" y="410" fill="#f5deb0" font-size="13" text-anchor="middle">#4 Old Market</text>
+<text x="616.0" y="430" fill="#a98c5a" font-size="11" text-anchor="middle">2460 kg · 5.14%</text>
+<rect x="730.0" y="195.8" width="84.0" height="190.2" rx="8" fill="#ffb340"/>
+<circle cx="772.0" cy="171.1" r="7" fill="#171006" stroke="#4ade80" stroke-width="3"/>
+<text x="772.0" y="185.8" fill="#fff3d6" font-size="14" font-weight="bold" text-anchor="middle">2.88</text>
+<text x="772.0" y="410" fill="#f5deb0" font-size="13" text-anchor="middle">#5 Hilltop</text>
+<text x="772.0" y="430" fill="#a98c5a" font-size="11" text-anchor="middle">6900 kg · 14.42%</text>
+</g>
+</svg>
